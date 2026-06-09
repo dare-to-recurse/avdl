@@ -1,0 +1,7 @@
+/target
+*.jar
+TODOs.md
+tmp/
+SESSION.md
+.claude/settings.local.json
+avro/
